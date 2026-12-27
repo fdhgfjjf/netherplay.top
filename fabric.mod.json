@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"nurclient","version":"1.0","name":"netherplay.top","environment":"client","mixins":["netherplay.mixins.json"],
+ "entrypoints":{"client":["nur.NurClient"]},
+ "depends":{"minecraft":"1.21.11","fabric-api":"*"}}
