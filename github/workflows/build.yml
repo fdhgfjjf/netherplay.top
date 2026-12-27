@@ -16,4 +16,4 @@ jobs:
       - run: copy mod\build\libs\netherplay-1.0.jar netherplay.jar
       - run: pyinstaller --onefile --windowed --name netherplay.top --add-data "netherplay.jar;." launcher.py
       - uses: actions/upload-artifact@v4
-        with: { name: netherplay.top, path: dist/netherplay.top.exe }
+        with: { name: netherplay.top, path: dist/netherplay.to
